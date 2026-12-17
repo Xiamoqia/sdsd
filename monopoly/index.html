@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MONOPOLY GO Free Dice Rolls</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #090b18;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 37px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #ffffff;
+    text-shadow: 3px 3px #6545e8;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 28px;
+    font-size: 15px;
+}
+
+.card {
+    background: #17192b;
+    padding: 28px 22px;
+    border-radius: 18px;
+    border: 1px solid #34365a;
+    box-shadow: 0 0 25px rgba(101,69,232,0.12);
+}
+
+h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+    color: #a99aff;
+}
+
+.description {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.dice {
+    background: linear-gradient(135deg, #6747e9, #302078);
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 20px rgba(101,69,232,0.2);
+}
+
+.dice .emoji {
+    font-size: 45px;
+    margin-bottom: 8px;
+}
+
+.dice h3 {
+    font-size: 25px;
+    margin-bottom: 6px;
+}
+
+.dice p {
+    font-size: 13px;
+    color: #e1dcff;
+}
+
+input, select {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    background: #252740;
+    border: 1px solid #41436a;
+    color: white;
+    font-size: 15px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #927aff;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(90deg, #6545e8, #9c7aff);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+}
+
+.notice {
+    font-size: 12px;
+    color: #777;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.footer {
+    color: #666;
+    font-size: 12px;
+    margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">MONOPOLY GO!</div>
+
+    <p class="subtitle">
+        Dice Rolls Offers & Rewards
+    </p>
+
+    <div class="card">
+
+        <h2>Free Dice Rolls</h2>
+
+        <p class="description">
+            Enter your Monopoly GO Player ID and
+            select your preferred dice offer.
+        </p>
+
+        <div class="dice">
+            <div class="emoji">🎲</div>
+            <h3>DICE REWARDS</h3>
+            <p>MONOPOLY GO OFFERS</p>
+        </div>
+
+        <form id="diceForm">
+
+            <input
+                type="text"
+                id="playerid"
+                placeholder="Enter Monopoly GO Player ID"
+                required
+            >
+
+            <select id="amount">
+                <option value="25">25 Dice Rolls Offer</option>
+                <option value="50">50 Dice Rolls Offer</option>
+                <option value="100">100 Dice Rolls Offer</option>
+                <option value="500">500 Dice Rolls Offer</option>
+            </select>
+
+            <button type="submit">
+                VIEW DICE OFFER
+            </button>
+
+        </form>
+
+    </div>
+
+    <p class="notice">
+        Demo rewards landing page.
+        No game password required.
+        Dice rewards are not guaranteed.
+    </p>
+
+    <div class="footer">
+        © 2026 Monopoly GO Rewards Offers
+    </div>
+
+</div>
+
+<script>
+document.getElementById("diceForm")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const playerid = document.getElementById("playerid").value.trim();
+
+    if (!playerid) {
+        return;
+    }
+
+    // Redirect to your link
+    window.location.href = "https://fin.hoprly.com/s?p=o0J6ouuUs5mxMTJ&s1=SUBID1HERE&s2=SUBID2HERE";
+
+});
+</script>
+
+</body>
+</html>
+
+<!-- Histats.com START (async) -->
+<script type="text/javascript">
+var _Hasync = _Hasync || [];
+_Hasync.push(['Histats.start', '1,5041695,4,0,0,0,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+
+(function() {
+var hs = document.createElement('script');
+hs.type = 'text/javascript';
+hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0]).appendChild(hs);
+})();
+</script>
+
+<noscript>
+<a href="/" target="_blank">
+<img src="//sstatic1.histats.com/0.gif?5041695&101"
+alt="free hit counter script" border="0">
+</a>
+</noscript>
+<!-- Histats.com END -->
