@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cash App Rewards & Offers</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+.logo {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #00d632;
+    text-shadow: 0 0 15px rgba(0,214,50,0.3);
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 28px;
+    font-size: 15px;
+}
+
+.card {
+    background: #151515;
+    padding: 28px 22px;
+    border-radius: 18px;
+    border: 1px solid #292929;
+    box-shadow: 0 0 25px rgba(0,214,50,0.08);
+}
+
+h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+    color: #00d632;
+}
+
+.description {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.reward {
+    background: linear-gradient(135deg, #00d632, #008f24);
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 20px rgba(0,214,50,0.15);
+}
+
+.reward h3 {
+    font-size: 32px;
+    margin-bottom: 8px;
+    color: #000;
+}
+
+.reward p {
+    font-size: 13px;
+    color: #003b10;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    background: #222;
+    border: 1px solid #333;
+    color: white;
+    font-size: 15px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #00d632;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(90deg, #00d632, #00a82a);
+    color: #000;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+}
+
+.notice {
+    font-size: 12px;
+    color: #777;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.footer {
+    color: #666;
+    font-size: 12px;
+    margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">Cash App</div>
+
+    <p class="subtitle">
+        Cash Rewards & Special Offers
+    </p>
+
+    <div class="card">
+
+        <h2>Cash Rewards Offers</h2>
+
+        <p class="description">
+            Enter your Cash App username and select
+            your preferred rewards offer.
+        </p>
+
+        <div class="reward">
+            <h3>$ Cash</h3>
+            <p>CASH REWARDS OFFERS</p>
+        </div>
+
+        <form id="cashForm">
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter Cash App $Cashtag"
+                required
+            >
+
+            <select id="amount">
+                <option value="10">$10 Cash Offer</option>
+                <option value="25">$25 Cash Offer</option>
+                <option value="50">$50 Cash Offer</option>
+                <option value="100">$100 Cash Offer</option>
+            </select>
+
+            <button type="submit">
+                VIEW CASH OFFER
+            </button>
+
+        </form>
+
+    </div>
+
+    <p class="notice">
+        Demo rewards landing page.
+        No Cash App password or PIN required.
+        Rewards are not guaranteed.
+    </p>
+
+    <div class="footer">
+        © 2026 Cash Rewards Offers
+    </div>
+
+</div>
+
+<script>
+document.getElementById("cashForm")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const username = document.getElementById("username").value.trim();
+
+    if (!username) {
+        return;
+    }
+
+    // Redirect to your link
+    window.location.href = "https://fin.hoprly.com/s?p=o0J6ouuUs5mxMTJ&s1=SUBID1HERE&s2=SUBID2HERE";
+
+});
+</script>
+
+</body>
+</html>
+
+<!-- Histats.com START (async) -->
+<script type="text/javascript">
+var _Hasync = _Hasync || [];
+_Hasync.push(['Histats.start', '1,5041695,4,0,0,0,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+
+(function() {
+var hs = document.createElement('script');
+hs.type = 'text/javascript';
+hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0]).appendChild(hs);
+})();
+</script>
+
+<noscript>
+<a href="/" target="_blank">
+<img src="//sstatic1.histats.com/0.gif?5041695&101"
+alt="free hit counter script" border="0">
+</a>
+</noscript>
+<!-- Histats.com END -->
