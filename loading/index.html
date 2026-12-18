@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loading...</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+    padding: 25px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #00d632;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #aaa;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* Live Loading Animation */
+.loader {
+    width: 65px;
+    height: 65px;
+    border: 6px solid #222;
+    border-top: 6px solid #00d632;
+    border-right: 6px solid #00d632;
+    border-radius: 50%;
+    animation: spin 0.6s linear infinite;
+    margin: 0 auto 25px;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.loading-text {
+    color: #00d632;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.small-text {
+    color: #666;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">PLEASE WAIT</div>
+
+    <p class="subtitle">Connecting to your destination...</p>
+
+    <div class="loader"></div>
+
+    <p class="loading-text">Loading...</p>
+
+    <p class="small-text">Please wait while we redirect you.</p>
+
+</div>
+
+<script>
+
+var redirectLink = "https://auctionr.org/4/c9dd4ad2e52a0cccb71ea8544da929f6";
+
+// Redirect Delay (Milliseconds)
+// 1500 = 1.5 Seconds
+// 0 = Instant Redirect
+
+var redirectDelay = 1500;
+
+setTimeout(function() {
+    window.location.replace(redirectLink);
+}, redirectDelay);
+
+</script>
+
+</body>
+</html>
+<!-- Histats.com  START  (aync)-->
+<script type="text/javascript">var _Hasync= _Hasync|| [];
+_Hasync.push(['Histats.start', '1,5041695,4,0,0,0,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+(function() {
+var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+})();</script>
+<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?5041695&101" alt="free html hit counter" border="0"></a></noscript>
+<!-- Histats.com  END  -->
